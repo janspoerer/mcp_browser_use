@@ -27,7 +27,7 @@ def load_env():
 def config_file():
     """Create a temporary config file for testing"""
     config_content = """
-default_model: gpt-4o-mini
+default_model: openai.gpt-6-luna
 
 logger:
     progress_display: false

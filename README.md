@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This project is no longer maintained.**
+> It receives no updates, bug fixes or security patches. Issues and pull requests are not reviewed.
+> Use it at your own risk.
 
 # MCP Browser Use
 
